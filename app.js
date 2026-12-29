@@ -71,7 +71,7 @@
     if (window.HLC_I18N) return Promise.resolve();
     if (__i18nLoading) return __i18nLoading;
     __i18nLoading = new Promise((res) => {
-      const s = document.createElement('script'); s.src = '/recipes-i18n.js';
+      const s = document.createElement('script'); s.src = '/recipes-i18n.js?v=20261229-103';
       s.onload = () => res(); s.onerror = () => res();
       document.head.appendChild(s);
     });

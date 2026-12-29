@@ -1,11 +1,11 @@
 // HLC service worker: stale-while-revalidate for the app shell (HTML/JS/CSS) so repeat
 // loads paint instantly from cache and refresh in the background; cache-first for
 // images/static; cache as offline fallback.
-const CACHE = 'hlc-v102-brigadeiro-method';
-const ASSETS = ['/', '/index.html', '/app.js', '/i18n.js', '/nutrients-i18n.js', '/recipes.js', '/vendor/html5-qrcode.min.js', '/icons/icon-192.png', '/icons/icon-512.png', '/manifest.webmanifest'];
+const CACHE = 'hlc-v103-versioned-recipes';
+const ASSETS = ['/', '/index.html', '/app.js?v=20261229-103', '/i18n.js', '/nutrients-i18n.js', '/recipes.js?v=20261229-103', '/vendor/html5-qrcode.min.js', '/icons/icon-192.png', '/icons/icon-512.png', '/manifest.webmanifest'];
 
 self.addEventListener('install', (event) => {
-  event.waitUntil(caches.open(CACHE).then((cache) => cache.addAll(ASSETS)).then(() => self.skipWaiting()));
+  event.waitUntil(caches.open(CACHE).then((cache) => cache.addAll(ASSETS.map((path) => new Request(path, { cache: 'reload' })))).then(() => self.skipWaiting()));
 });
 
 self.addEventListener('activate', (event) => {
