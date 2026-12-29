@@ -6,11 +6,11 @@ window.HLC_I18N = {
     "pt": {
       "title": "Trufas de Brigadeiro Sem Leite",
       "desc": "O docinho mais amado do Brasil, feito de um jeito limpo — enrole, gele e compartilhe.",
-      "why": "o cacau de verdade traz polifenóis e uma leve sensação de bem-estar, e a porção em bocado mantém o prazer sem o pico de açúcar.",
+      "why": "O cacau contém polifenóis, e as porções pequenas tornam estas trufas fáceis de compartilhar.",
       "tags": [
         "Sem glúten",
-        "Sem lactose",
-        "Sem açúcar refinado",
+        "Sem leite",
+        "Adoçado com xarope de bordo",
         "Porção controlada"
       ],
       "ingredients": [
@@ -18,10 +18,15 @@ window.HLC_I18N = {
         "3 colheres de sopa de xarope de bordo",
         "4 colheres de sopa de cacau em pó",
         "1 colher de sopa de óleo de coco",
-        "30 g de chocolate amargo (70%+)",
+        "30 g de chocolate amargo sem leite (70%+)",
         "Nibs de cacau, para enrolar"
       ],
-      "steps": [],
+      "steps": [
+        "Misture o leite, o xarope de bordo e o cacau em uma panela em fogo baixo.",
+        "Mexa constantemente por 8–10 minutos, até engrossar e desgrudar da panela.",
+        "Fora do fogo, misture o óleo de coco e o chocolate; deixe esfriar e leve à geladeira por 1 hora.",
+        "Modele bolinhas e passe-as nos nibs de cacau."
+      ],
       "swaps": [
         "leite de amêndoas → leite de coco",
         "enrole em coco ralado em vez dos nibs."
@@ -30,11 +35,11 @@ window.HLC_I18N = {
     "es": {
       "title": "Trufas de Brigadeiro sin Lácteos",
       "desc": "El dulce favorito de Brasil, hecho con ingredientes limpios: enróllalos, enfríalos y compártelos.",
-      "why": "el cacao real aporta polifenoles y un suave impulso al ánimo, y la porción pequeña te da el placer sin el bajón de azúcar.",
+      "why": "El cacao contiene polifenoles y las porciones pequeñas facilitan compartir estas trufas.",
       "tags": [
         "Sin gluten",
         "Sin lácteos",
-        "Sin azúcar refinada",
+        "Endulzado con jarabe de arce",
         "Porción controlada"
       ],
       "ingredients": [
@@ -42,10 +47,15 @@ window.HLC_I18N = {
         "3 cucharadas de jarabe de arce",
         "4 cucharadas de cacao en polvo",
         "1 cucharada de aceite de coco",
-        "30 g de chocolate negro (70%+)",
+        "30 g de chocolate negro sin lácteos (70%+)",
         "Nibs de cacao, para rebozar"
       ],
-      "steps": [],
+      "steps": [
+        "Mezcla la leche, el jarabe de arce y el cacao en una cacerola a fuego bajo.",
+        "Remueve constantemente durante 8–10 minutos hasta que espese y se despegue de la cacerola.",
+        "Retira del fuego, incorpora el aceite de coco y el chocolate; deja enfriar y refrigera durante 1 hora.",
+        "Forma bolitas del tamaño de un bocado y rebózalas en nibs de cacao."
+      ],
       "swaps": [
         "leche de almendras → leche de coco",
         "rebózalas en coco rallado en lugar de nibs."
@@ -54,11 +64,11 @@ window.HLC_I18N = {
     "it": {
       "title": "Tartufini di Brigadeiro Senza Latte",
       "desc": "Il dolcetto fondente preferito del Brasile, in versione pulita — arrotolali, falli raffreddare, condividili.",
-      "why": "il cacao vero apporta polifenoli e una leggera carica di buonumore, mentre la porzione a morso mantiene il piacere senza il crollo glicemico.",
+      "why": "Il cacao contiene polifenoli e le piccole porzioni rendono questi tartufini facili da condividere.",
       "tags": [
         "Senza glutine",
         "Senza latticini",
-        "Senza zuccheri raffinati",
+        "Dolcificato con sciroppo d'acero",
         "Porzione controllata"
       ],
       "ingredients": [
@@ -66,10 +76,15 @@ window.HLC_I18N = {
         "3 cucchiai di sciroppo d'acero",
         "4 cucchiai di cacao amaro in polvere",
         "1 cucchiaio di olio di cocco",
-        "30 g di cioccolato fondente (70%+)",
+        "30 g di cioccolato fondente senza latte (70%+)",
         "Granella di cacao, per rotolare"
       ],
-      "steps": [],
+      "steps": [
+        "Mescola il latte, lo sciroppo d'acero e il cacao in una casseruola a fuoco basso.",
+        "Mescola continuamente per 8–10 minuti, finché il composto si addensa e si stacca dalla casseruola.",
+        "Togli dal fuoco, incorpora l'olio di cocco e il cioccolato; lascia raffreddare, poi metti in frigorifero per 1 ora.",
+        "Forma delle palline da un boccone e passale nella granella di cacao."
+      ],
       "swaps": [
         "mandorla → latte di cocco",
         "rotola nel cocco rapé invece che nella granella."
@@ -78,11 +93,11 @@ window.HLC_I18N = {
     "zh": {
       "title": "无乳巴西布里加德罗松露球",
       "desc": "巴西人最爱的巧克力软糖小点，做法更干净——搓成球、冷藏、与人分享。",
-      "why": "真正的可可能带来多酚和温和的愉悦感，一口大小的份量让你尽享美味，又不会有血糖骤降的负担。",
+      "why": "可可含有多酚，一口大小的松露球方便与他人分享。",
       "tags": [
         "无麸质",
         "无乳制品",
-        "无精制糖",
+        "枫糖浆调味",
         "份量友好"
       ],
       "ingredients": [
@@ -90,10 +105,15 @@ window.HLC_I18N = {
         "3汤匙枫糖浆",
         "4汤匙可可粉",
         "1汤匙椰子油",
-        "30克黑巧克力（可可含量70%以上）",
+        "30克无乳黑巧克力（可可含量70%以上）",
         "可可碎，用于裹球"
       ],
-      "steps": [],
+      "steps": [
+        "在锅中用小火将杏仁奶、枫糖浆和可可粉搅拌均匀。",
+        "持续搅拌8–10分钟，直至混合物变稠并与锅壁分离。",
+        "关火后加入椰子油和巧克力，搅拌均匀，放凉后冷藏1小时。",
+        "搓成一口大小的小球，裹上可可碎。"
+      ],
       "swaps": [
         "杏仁奶 → 椰奶",
         "用椰蓉代替可可碎裹球。"
@@ -102,11 +122,11 @@ window.HLC_I18N = {
     "hi": {
       "title": "डेयरी-फ्री ब्रिगेडेरो ट्रफल्स",
       "desc": "ब्राज़ील की पसंदीदा फज बाइट, अब सेहतमंद अंदाज़ में — बेलिए, ठंडा कीजिए, बांटिए।",
-      "why": "असली काकाओ पॉलीफेनॉल्स देता है और मूड को हल्के से बेहतर करता है, और छोटा साइज़ स्वाद का मज़ा देता है बिना शुगर क्रैश के।",
+      "why": "काकाओ में पॉलीफेनॉल्स होते हैं और छोटे आकार के ये ट्रफल्स आसानी से साझा किए जा सकते हैं।",
       "tags": [
         "ग्लूटेन-फ्री",
         "डेयरी-फ्री",
-        "रिफाइंड-शुगर-फ्री",
+        "मेपल सिरप से मीठा",
         "पोर्शन-फ्रेंडली"
       ],
       "ingredients": [
@@ -114,10 +134,15 @@ window.HLC_I18N = {
         "3 बड़े चम्मच मेपल सिरप",
         "4 बड़े चम्मच काकाओ पाउडर",
         "1 बड़ा चम्मच नारियल तेल",
-        "30 ग्राम डार्क चॉकलेट (70%+)",
+        "30 ग्राम डेयरी-फ्री डार्क चॉकलेट (70%+)",
         "बेलने के लिए काकाओ निब्स"
       ],
-      "steps": [],
+      "steps": [
+        "एक पैन में धीमी आँच पर बादाम दूध, मेपल सिरप और काकाओ पाउडर को मिलाएँ।",
+        "8–10 मिनट लगातार चलाएँ, जब तक मिश्रण गाढ़ा होकर पैन से अलग होने लगे।",
+        "आँच से हटाकर नारियल तेल और चॉकलेट मिलाएँ; ठंडा करें, फिर 1 घंटे के लिए फ्रिज में रखें।",
+        "छोटी गोलियाँ बनाएँ और उन्हें काकाओ निब्स में लपेटें।"
+      ],
       "swaps": [
         "बादाम दूध → नारियल दूध",
         "निब्स की जगह कसा हुआ नारियल में बेलें।"
@@ -126,11 +151,11 @@ window.HLC_I18N = {
     "he": {
       "title": "טראפלס בריגדיירו ללא חלב",
       "desc": "החטיף השוקולדי האהוב על ברזיל, בגרסה נקייה — מגלגלים, מקררים, חולקים.",
-      "why": "קקאו אמיתי מספק פוליפנולים והרמה עדינה במצב הרוח, והמנה בגודל ביס שומרת על ההנאה בלי קריסת הסוכר.",
+      "why": "קקאו מכיל פוליפנולים, והגודל הקטן של הטראפלס מאפשר לחלוק אותם בקלות.",
       "tags": [
         "ללא גלוטן",
         "ללא חלב",
-        "ללא סוכר מזוקק",
+        "ממותק בסירופ מייפל",
         "ידידותי למנות"
       ],
       "ingredients": [
@@ -138,10 +163,15 @@ window.HLC_I18N = {
         "3 כפות סירופ מייפל",
         "4 כפות אבקת קקאו",
         "1 כף שמן קוקוס",
-        "30 גרם שוקולד מריר (70%+)",
+        "30 גרם שוקולד מריר ללא חלב (70%+)",
         "פתיתי קקאו, לגלגול"
       ],
-      "steps": [],
+      "steps": [
+        "טורפים את חלב השקדים, סירופ המייפל ואבקת הקקאו בסיר על אש נמוכה.",
+        "מערבבים ללא הפסקה במשך 8–10 דקות, עד שהתערובת מסמיכה ונפרדת מדפנות הסיר.",
+        "מסירים מהאש, מערבבים פנימה את שמן הקוקוס והשוקולד; מצננים ומקררים במקרר במשך שעה.",
+        "מגלגלים לכדורים בגודל ביס ומצפים בפתיתי קקאו."
+      ],
       "swaps": [
         "חלב שקדים → חלב קוקוס",
         "לגלגל בקוקוס מגורד במקום פתיתי קקאו."

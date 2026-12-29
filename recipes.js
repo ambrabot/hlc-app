@@ -16,7 +16,7 @@ window.HLC_RECIPES = [
     "tags": [
       "Gluten-free",
       "Dairy-free",
-      "Refined-sugar-free",
+      "Maple-sweetened",
       "Portion-friendly"
     ],
     "macros": {
@@ -26,7 +26,7 @@ window.HLC_RECIPES = [
       "fat": "2g",
       "fiber": "1g"
     },
-    "why": "real cacao delivers polyphenols and a gentle mood lift, and the bite-size portion keeps the pleasure without the sugar crash.",
+    "why": "Cacao contains polyphenols, and bite-size portions make these truffles easy to share.",
     "swaps": [
       "almond → coconut milk",
       "roll in shredded coconut instead of nibs."
@@ -36,11 +36,17 @@ window.HLC_RECIPES = [
       "3 tbsp maple syrup",
       "4 tbsp cacao powder",
       "1 tbsp coconut oil",
-      "30 g dark chocolate (70%+)",
+      "30 g dairy-free dark chocolate (70%+)",
       "Cacao nibs, to roll"
     ],
     "daypart": "dessert",
-    "minutes": 20
+    "minutes": 20,
+    "steps": [
+      "Whisk milk, maple and cacao in a pan over low heat.",
+      "Stir constantly for 8–10 minutes until thick and it pulls away from the pan.",
+      "Off heat, stir in coconut oil and chocolate; cool, then chill for 1 hour.",
+      "Roll into bite-size balls and coat in cacao nibs."
+    ]
   },
   {
     "id": "fudge-brownie",
